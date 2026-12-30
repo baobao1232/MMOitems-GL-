@@ -1,13 +1,13 @@
 speed: Tốc độ
 slow: Chậm
 fast-digging: Đào nhanh
-slow-digging: Đào chậm
-increase-damage: Tăng sát thương
-heal: Hồi phục
-harm: Gây hại
-jump: Nhảy cao
-confusion: Chóng mặt
-regeneration: Hồi máu
+slow-digging: Mệt mỏi khi đào
+increase-damage: Sức mạnh
+heal: Hồi máu tức thì
+harm: Sát thương tức thì
+jump: Tăng sức bật
+confusion: Buồn nôn
+regeneration: Hồi phục
 damage-resistance: Kháng sát thương
 fire-resistance: Kháng lửa
 water-breathing: Thở dưới nước
@@ -15,19 +15,25 @@ invisibility: Tàng hình
 blindness: Mù
 night-vision: Nhìn trong bóng tối
 hunger: Đói
-weakness: Kiệt sức
-poison: Độc
+weakness: Suy yếu
+poison: Nhiễm độc
 wither: Khô héo
-health-boost: Tăng máu
+health-boost: Tăng máu tối đa
 absorption: Hấp thụ
-saturation: Bão hòa
+saturation: No bụng
 glowing: Phát sáng
-levitation: Lơ lửng
+levitation: Bay lơ lửng
 luck: May mắn
 unluck: Xui xẻo
 slow-falling: Rơi chậm
-conduit-power: Hiệu ứng thủy triều
-dolphins-grace: Ân huệ của cá heo
-bad-omen: Điềm xấu
-hero-of-the-village: Anh hùng dân làng
+conduit-power: Sức mạnh thủy triều
+dolphins-grace: Ân huệ cá heo
+bad-omen: Điềm gở
+hero-of-the-village: Anh hùng làng
 darkness: Bóng tối
+minecraft:wind-charged: 'Nạp gió'
+minecraft:raid-omen: 'Điềm báo đột kích'
+minecraft:infested: 'Nhiễm ký sinh'
+minecraft:weaving: 'Dệt tơ'
+minecraft:trial-omen: 'Điềm báo thử thách'
+minecraft:oozing: 'Rỉ dịch'
