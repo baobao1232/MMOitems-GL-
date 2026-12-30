@@ -1,23 +1,23 @@
 cast-mode:
-  cast: Thực hiện
+  cast: Kích hoạt
   shoot-bow: Bắn cung
   shoot-trident: Ném đinh ba
-  sneak: Shift
+  sneak: Cúi người
   shift-left-click: Shift + chuột trái
-  arrow-tick: Arrow Tick
-  timer: Thời gian
+  arrow-tick: Mỗi nhịp của mũi tên
+  timer: Theo thời gian
   death: Khi chết
   trident-land: Đinh ba chạm đất
   arrow-land: Mũi tên chạm đất
-  trident-tick: Đinh ba trúng
-  kill-entity: Giết thực thể
+  trident-tick: Mỗi nhịp của đinh ba
+  kill-entity: Tiêu diệt thực thể
   right-click: Chuột phải
   attack: Tấn công
-  arrow-hit: Mũi tên bắn trúng
+  arrow-hit: Mũi tên trúng mục tiêu
   login: Đăng nhập
-  api: Api
-  damaged: Bị tấn công
+  api: API
+  damaged: Khi nhận sát thương
   left-click: Chuột trái
-  trident-hit: Trúng đinh ba
-  damaged-by-entity: Bị tấn công bởi thực thể
-  shift-right-click: Shift + chuột phải 
+  trident-hit: Đinh ba trúng mục tiêu
+  damaged-by-entity: Bị thực thể tấn công
+  shift-right-click: Shift + chuột phải
