@@ -1,135 +1,181 @@
-#Weapon Stats
+# Chỉ số vũ khí
 attack-damage: '&3 &7➸ Sát thương: &f{value}'
-attack-speed: '&3 &7➸ Tốc độ đánh: &f{value}'
+attack-speed: '&3 &7➸ Tốc độ tấn công: &f{value}'
 critical-strike-chance: '&3 &7■ Tỷ lệ chí mạng: &f<plus>{value}%'
-critical-strike-power: '&3 &7■ Sát thương chí mạng: &f<plus>{value}%'
+critical-strike-power: '&3 &7■ Sức mạnh chí mạng: &f<plus>{value}%'
 skill-critical-strike-chance: '&3 &7■ Tỷ lệ chí mạng kỹ năng: &f<plus>{value}%'
 skill-critical-strike-power: '&3 &7■ Sát thương chí mạng kỹ năng: &f<plus>{value}%'
-range: '&3 &7■ Phạm vi: &f{value}'
-mana-cost: '&3 &7■ Sử dụng &9{value} Mana'
-stamina-cost: '&3 &7■ Sử dụng &9{value} Stamina'
-arrow-velocity: '&3 &7■ Vận tốc mũi tên: &f{value}'
-blunt-power: '&3 &7■ Đánh lan: &f{value}'
-blunt-rating: '&3 &7■ Tỷ lệ lan: &f{value}%'
-two-handed: '&3 &7■ Hai tay'
-handworn: '&3 &7■ Handworn'
-knockback: '&3 &7■ Bật lùi: &f{value}'
-recoil: '&3 &7■ Giật: &f{value}%'
-note-weight: '&3 &7■ Lưu ý Trọng lượng: &f{value}'
+range: '&3 &7■ Tầm đánh: &f{value}'
+mana-cost: '&3 &7■ Tiêu hao &9{value} Mana'
+stamina-cost: '&3 &7■ Tiêu hao &9{value} Thể lực'
+arrow-velocity: '&3 &7■ Tốc độ bay của mũi tên: &f{value}'
+blunt-power: '&3 &7■ Lực đánh cùn: &f{value}'
+blunt-rating: '&3 &7■ Tỷ lệ đánh cùn: &f{value}%'
+two-handed: '&3 &7■ Vũ khí hai tay'
+handworn: '&3 &7■ Trang bị trên tay'
+knockback: '&3 &7■ Đẩy lùi: &f{value}'
+recoil: '&3 &7■ Độ giật: &f{value}%'
+note-weight: '&3 &7■ Trọng lượng nốt nhạc: &f{value}'
 lifesteal: '&3 &7■ Hút máu: &c+{value}%'
-spell-vampirism: '&3 &7■ Hút máu kỹ năng: &c+{value}%'
-#Extra Damage
+spell-vampirism: '&3 &7■ Hút máu từ kỹ năng: &c+{value}%'
+
+# Sát thương bổ sung
 pve-damage: '&3 &7■ Sát thương PvE: &f<plus>{value}%'
 pvp-damage: '&3 &7■ Sát thương PvP: &f<plus>{value}%'
-magic-damage: '&3 &7■ Sát thương pháp thuật: &f<plus>{value}%'
+magic-damage: '&3 &7■ Sát thương phép: &f<plus>{value}%'
 weapon-damage: '&3 &7■ Sát thương vũ khí: &f<plus>{value}%'
-undead-damage: '&3 &7■ Sát thương Undead: &f<plus>{value}%'
+undead-damage: '&3 &7■ Sát thương lên xác sống: &f<plus>{value}%'
 skill-damage: '&3 &7■ Sát thương kỹ năng: &f<plus>{value}%'
 physical-damage: '&3 &7■ Sát thương vật lý: &f<plus>{value}%'
-projectile-damage: '&3 &7■ Sát thương vật bắn ra: &f<plus>{value}%'
-faction-damage-undead: '&3 &7■ Sát  của phe Undead: &f<plus>{value}%'
-#Abilities
-ability-format: '&a>&8| &7{trigger} &8|&e|&8| &7&l{ability}'
-ability-modifier: ' &3>&8|&7 {modifier}&8: &f{value}'
-ability-splitter: '&8'
-#Armor Stats
-block-power: '&3 &7■ Chặn đòn: &f<plus>{value}%'
-block-rating: '&3 &7■ Tỷ lệ chặn: &f<plus>{value}%'
-block-cooldown-reduction: '&3 &7■ Giảm thời gian hồi chặn đòn: &f<plus>{value}%'
-dodge-rating: '&3 &7■ Tỷ lệ né: &f<plus>{value}%'
-dodge-cooldown-reduction: '&3 &7■ Giảm thời gian né: &f<plus>{value}%'
-parry-rating: '&3 &7■ Tỷ lệ phản đòn: &f<plus>{value}%'
-parry-cooldown-reduction: '&3 &7■ Giảm thời gian hồi phản đòn: &f<plus>{value}%'
+projectile-damage: '&3 &7■ Sát thương đạn/mũi tên: &f<plus>{value}%'
+faction-damage-undead: '&3 &7■ Sát thương lên phe xác sống: &f<plus>{value}%'
+
+# Kỹ năng
+ability:
+  general-format: "&8| &7{trigger} &8|&e|&8| &7&l{ability}"
+  modifier-if-any: "\n"
+  modifier-foreach: "&7{modifier}&8: &f{value}"
+  modifier-splitter: " &8&l|&7 "
+  modifiers-per-line: 3
+  ability-splitter:
+    enabled: true
+    format: ''
+
+# Chỉ số giáp
+block-power: '&3 &7■ Sức mạnh đỡ đòn: &f<plus>{value}%'
+block-rating: '&3 &7■ Tỷ lệ đỡ đòn: &f<plus>{value}%'
+block-cooldown-reduction: '&3 &7■ Giảm hồi chiêu đỡ đòn: &f<plus>{value}%'
+dodge-rating: '&3 &7■ Tỷ lệ né tránh: &f<plus>{value}%'
+dodge-cooldown-reduction: '&3 &7■ Giảm hồi chiêu né tránh: &f<plus>{value}%'
+parry-rating: '&3 &7■ Tỷ lệ đỡ phản công: &f<plus>{value}%'
+parry-cooldown-reduction: '&3 &7■ Giảm hồi chiêu phản đòn: &f<plus>{value}%'
 armor: '&3 &7✠ Giáp: &f<plus>{value}'
-armor-toughness: '&3 &7✠ Độ bền giáp: &f<plus>{value}'
-knockback-resistance: '&3 &7✠ Kháng bật lùi: &f<plus>{value}%'
-max-health: '&3 &7❤ Máu:&c <plus>{value}'
+armor-toughness: '&3 &7✠ Độ cứng của giáp: &f<plus>{value}'
+knockback-resistance: '&3 &7✠ Kháng đẩy lùi: &f<plus>{value}%'
+max-health: '&3 &7❤ Máu tối đa: &c<plus>{value}'
 movement-speed: '&3 &7■ Tốc độ di chuyển: &f<plus>{value}'
-#Damage Reduction
+
+# Giảm sát thương
 defense: '&3 &7■ Phòng thủ: &f<plus>{value}'
 damage-reduction: '&3 &7■ Giảm sát thương: &f<plus>{value}%'
-fall-damage-reduction: '&3 &7■ Giảm sát thương rơi: &f<plus>{value}%'
-fire-damage-reduction: '&3 &7■ Giảm sát thương lửa: &f<plus>{value}%'
-magic-damage-reduction: '&3 &7■ Giảm sát thương pháp thuật: &f<plus>{value}%'
-projectile-damage-reduction: '&3 &7■ Giảm sát thương vật bắn ra: &f<plus>{value}%'
+fall-damage-reduction: '&3 &7■ Giảm sát thương khi rơi: &f<plus>{value}%'
+fire-damage-reduction: '&3 &7■ Giảm sát thương từ lửa: &f<plus>{value}%'
+magic-damage-reduction: '&3 &7■ Giảm sát thương phép: &f<plus>{value}%'
+projectile-damage-reduction: '&3 &7■ Giảm sát thương từ đạn/mũi tên: &f<plus>{value}%'
 physical-damage-reduction: '&3 &7■ Giảm sát thương vật lý: &f<plus>{value}%'
 pve-damage-reduction: '&3 &7■ Giảm sát thương PvE: &f<plus>{value}%'
 pvp-damage-reduction: '&3 &7■ Giảm sát thương PvP: &f<plus>{value}%'
-#RPG stats
+
+# Chỉ số RPG
 health-regeneration: '&3 &7■ Hồi máu: &f<plus>{value}'
 max-mana: '&3 &7■ Mana tối đa: &f<plus>{value}'
 mana-regeneration: '&3 &7■ Hồi mana: &f<plus>{value}'
-max-stamina: '&3 &7■ Stamina tối đa: &f<plus>{value}'
-stamina-regeneration: '&3 &7■ Hồi stamina: &f<plus>{value}'
-cooldown-reduction: '&3 &7■ Giảm thời gian hồi kỹ năng: &f<plus>{value}%'
-additional-experience: '&3 &7■ Kinh nghiệm bổ sung: &f<plus>{value}%'
-additional-experience-alchemy: '&7■ Kinh nghiệm Alchemy bổ sung: &f<plus>{value}%'
-additional-experience-enchanting: '&7■ Kinh nghiệm Enchanting bổ sung: &f<plus>{value}%'
-additional-experience-farming: '&7■ Kinh nghiệm Farming bổ sung: &f<plus>{value}%'
-additional-experience-fishing: '&7■ Kinh nghiệm Fishing bổ sung: &f<plus>{value}%'
-additional-experience-mining: '&7■ Kinh nghiệm Mining bổ sung: &f<plus>{value}%'
-additional-experience-smelting: '&7■ Kinh nghiệm Smelting bổ sung: &f<plus>{value}%'
-additional-experience-smithing: '&7■ Kinh nghiệm Smithing bổ sung: &f<plus>{value}%'
-additional-experience-woodcutting: '&7■ Kinh nghiệm Woodcutting bổ sung: &f<plus>{value}%'
-#Extra Options
-perm-effect: '&3 &7■ &f{effect} vĩnh viễn'
-command: '&3 &7■ Lệnh: &f{format} &3 &7(&f{cooldown}&3 &7s)'
-item-cooldown: '&3 &7■ &f{value}&3 &7s đếm ngược'
-arrow-potion-effects: '&3 &7■ Hiệu ứng tên: &f{effect}'
-#Consumables
-restore-health: '&3 &7■ Khôi phục &f{value} &7Máu'
-restore-food: '&3 &7■ Khôi phục &f{value} &7Food'
-restore-saturation: '&3 &7■ Khôi phục &f{value} &7Saturation'
-restore-mana: '&3 &7■ Khôi phục &f{value} &7Mana'
-restore-stamina: '&3 &7■ Khôi phục &f{value} &7Stamina'
-effect: '&3 &7■ Nhận &f{effect} &7với &f{duration} &7s'
+max-stamina: '&3 &7■ Thể lực tối đa: &f<plus>{value}'
+stamina-regeneration: '&3 &7■ Hồi thể lực: &f<plus>{value}'
+cooldown-reduction: '&3 &7■ Giảm hồi chiêu kỹ năng: &f<plus>{value}%'
+additional-experience: '&3 &7■ Kinh nghiệm cộng thêm: &f<plus>{value}%'
+additional-experience-alchemy: '&7■ Kinh nghiệm Giả kim cộng thêm: &f<plus>{value}%'
+additional-experience-enchanting: '&7■ Kinh nghiệm Phù phép cộng thêm: &f<plus>{value}%'
+additional-experience-farming: '&7■ Kinh nghiệm Nông nghiệp cộng thêm: &f<plus>{value}%'
+additional-experience-fishing: '&7■ Kinh nghiệm Câu cá cộng thêm: &f<plus>{value}%'
+additional-experience-mining: '&7■ Kinh nghiệm Khai khoáng cộng thêm: &f<plus>{value}%'
+additional-experience-smelting: '&7■ Kinh nghiệm Luyện kim cộng thêm: &f<plus>{value}%'
+additional-experience-smithing: '&7■ Kinh nghiệm Rèn cộng thêm: &f<plus>{value}%'
+additional-experience-woodcutting: '&7■ Kinh nghiệm Đốn gỗ cộng thêm: &f<plus>{value}%'
+
+# Thuộc tính từ Minecraft 1.20.2 trở lên
+block-break-speed: '&3 &7■ Tốc độ đào khối: &f<plus>{value}'
+block-interaction-range: '&3 &7■ Tầm tương tác khối: &f<plus>{value}'
+entity-interaction-range: '&3 &7■ Tầm tương tác thực thể: &f<plus>{value}'
+fall-damage-multiplier: '&3 &7■ Hệ số sát thương khi rơi: &f<plus>{value}%'
+gravity: '&3 &7■ Trọng lực: &f<plus>{value}%'
+jump-strength: '&3 &7■ Sức bật nhảy: &f<plus>{value}'
+max-absorption: '&3 &7■ Lượng hấp thụ tối đa: &f<plus>{value}'
+safe-fall-distance: '&3 &7■ Khoảng cách rơi an toàn: &f<plus>{value}'
+scale: '&3 &7■ Kích thước: &f<plus>{value}%'
+step-height: '&3 &7■ Độ cao bước chân: &f<plus>{value}'
+burning-time: '&3 &7■ Thời gian bốc cháy: &f<plus>{value}%'
+explosion-knockback-resistance: '&3 &7■ Kháng đẩy lùi từ vụ nổ: &f<plus>{value}%'
+mining-efficiency: '&3 &7■ Hiệu suất đào: &f<plus>{value}'
+movement-efficiency: '&3 &7■ Hiệu suất di chuyển: &f<plus>{value}%'
+oxygen-bonus: '&3 &7■ Khả năng thở dưới nước: &f<plus>{value}'
+sneaking-speed: '&3 &7■ Tốc độ khi cúi người: &f<plus>{value}%'
+submerged-mining-speed: '&3 &7■ Tốc độ đào dưới nước: &f<plus>{value}%'
+sweeping-damage-ratio: '&3 &7■ Tỷ lệ sát thương quét: &f<plus>{value}%'
+water-movement-efficiency: '&3 &7■ Hiệu suất di chuyển dưới nước: &f<plus>{value}%'
+
+# Tùy chọn bổ sung
+perm-effects: '&3 &7■ Hiệu ứng vĩnh viễn: &f{effect}'
+commands: '&3 &7■ Lệnh: &f{format} &3 &7(&f{cooldown}&3 &7 giây)'
+item-cooldown: '&3 &7■ Hồi chiêu: &f{value}&3 &7 giây'
+arrow-potion-effects: '&3 &7■ Hiệu ứng mũi tên: &f{effect}'
+
+# Vật phẩm tiêu hao
+restore-health: '&3 &7■ Hồi &f{value} &7máu'
+restore-food: '&3 &7■ Hồi &f{value} &7điểm thức ăn'
+restore-saturation: '&3 &7■ Hồi &f{value} &7độ no'
+restore-mana: '&3 &7■ Hồi &f{value} &7mana'
+restore-stamina: '&3 &7■ Hồi &f{value} &7thể lực'
+effects: '&3 &7■ Nhận hiệu ứng &f{effect} &7trong &f{duration} &7giây'
 repair: '&3 &7■ Sửa chữa: &f{value}'
 repair-percent: '&3 &7■ Sửa chữa: &f{value}%'
-can-identify: '&3 &7■ Có thể xác định vật phẩm.'
-can-deconstruct: '&3 &7■ Có thể giải cấu trúc vật phẩm theo loại.'
-can-deskin: '&3 &7■ Can de-skin skinned items.'
+can-identify: '&3 &7■ Có thể giám định vật phẩm.'
+can-deconstruct: '&3 &7■ Có thể phân rã vật phẩm có phẩm cấp.'
+can-deskin: '&3 &7■ Có thể gỡ ngoại hình khỏi vật phẩm.'
 success-rate: '&3 &7■ Tỷ lệ thành công: &a&l{value}%'
-max-consume: '&3 &7■ &f{value} &7Lần dùng còn lại'
-#Gem Stones
-empty-gem-socket: '&a◆ Trống {name} nơi đặt Gem'
-filled-gem-socket: '&a◆ {name}'
-when-applied: '&aKhi được áp dụng:'
-gem-stone-lore: '&8&l[&2&l*&8&l] &aKéo vào vật phẩm &7để áp dụng!'
-#Soulbound
-soulbinding-chance: '&3 &7■ Có cơ hội &a{value}% &7ràng buộc vật phẩm của .'
-soulbound-break-chance: '&3 &7■ Có cơ hội &a{value}% &7phá vỡ soulbounds.'
-soulbound-level: '&3 &7■ Cấp &e{value} &7Soulbound'
-#Tools
-autosmelt: '&3 &7■ &fTự động nung'
+max-consume: '&3 &7■ Còn &f{value} &7lần sử dụng'
+
+# Đá quý
+gem-stone-lore: '&8&l[&2&l*&8&l] &aKéo thả lên vật phẩm &7để khảm!'
+gem-sockets:
+  empty: '&a◆ Ô khảm {name} đang trống'
+  filled: '&a◆ {name}'
+
+# Khế ước linh hồn
+soulbinding-chance: '&3 &7■ Có &a{value}% &7tỷ lệ liên kết linh hồn với vật phẩm.'
+soulbound-break-chance: '&3 &7■ Có &a{value}% &7tỷ lệ phá bỏ liên kết linh hồn.'
+soulbound-level: '&3 &7■ Khế Ước Linh Hồn cấp &e{value}'
+
+# Công cụ
+autosmelt: '&3 &7■ &fTự động nung quặng'
 bouncing-crack: '&3 &7■ &fĐào lan'
-pickaxe-power: '&3 &7■ &fPickaxe Power: &a{value}'
+pickaxe-power: '&3 &7■ &fSức mạnh cuốc: &a{value}'
 durability: '&7Độ bền: {current} / {max}'
-#General
+
+# Chung
 item-type: '&c{type}'
-tier: '&3 &7Loại: {value}'
-required-class: '&3 &7{value} Item'
-required-level: '&eYêu cầu Lvl {value}'
-#MMOCore Attributes
-required-dexterity: '&eYêu cầu &c{value} &eDexterity'
-required-strength: '&eYêu cầu &c{value} &eStrength'
-required-intelligence: '&eYêu cầu &c{value} &eIntelligence'
-additional-dexterity: '&3 &7■ Thêm Dexterity: &f<plus>{value}'
-additional-strength: '&3 &7■ Thêm Strength: &f<plus>{value}'
-additional-intelligence: '&3 &7■ Thêm Intelligence: &f<plus>{value}'
-#Professions
-profession-alchemy: '&eAlchemy Level: &c{value}'
-profession-enchanting: '&eEnchanting Level: &c{value}'
-profession-farming: '&eFarming Level: &c{value}'
-profession-fishing: '&eFishing Level: &c{value}'
-profession-mining: '&eMining Level: &c{value}'
-profession-smelting: '&eSmelting Level: &c{value}'
-profession-smithing: '&eSmithing Level: &c{value}'
-profession-woodcutting: '&eWoodcutting Level: &c{value}'
-#Elemental Stat Format
-elemental-damage: '{color}{icon}&7 {value} {element} Sát thương'
-elemental-damage-percent: '{color}{icon}&7 +{value}% {element} Sát thương'
-elemental-defense: '{color}{icon}&7 {value} {element} Phòng thủ'
-elemental-defense-percent: '{color}{icon}&7 +{value}% {element} Phòng thủ'
-elemental-weakness: '{color}{icon}&7 {value}% {element} Weakness'
-#Custom stats
+tier: '&3 &7Phẩm cấp: {value}'
+required-class: '&3 &7Vật phẩm dành cho {value}'
+required-level: '&eYêu cầu cấp độ {value}'
+
+# Thuộc tính MMOCore
+required-dexterity: '&eYêu cầu &c{value} &eĐiểm Khéo léo'
+required-strength: '&eYêu cầu &c{value} &eĐiểm Sức mạnh'
+required-intelligence: '&eYêu cầu &c{value} &eĐiểm Trí tuệ'
+additional-dexterity: '&3 &7■ Khéo léo cộng thêm: &f<plus>{value}'
+additional-strength: '&3 &7■ Sức mạnh cộng thêm: &f<plus>{value}'
+additional-intelligence: '&3 &7■ Trí tuệ cộng thêm: &f<plus>{value}'
+
+# Nghề nghiệp MMOCore
+profession-alchemy: '&eYêu cầu cấp Giả kim {value}'
+profession-enchanting: '&eYêu cầu cấp Phù phép {value}'
+profession-farming: '&eYêu cầu cấp Nông nghiệp {value}'
+profession-fishing: '&eYêu cầu cấp Câu cá {value}'
+profession-mining: '&eYêu cầu cấp Khai khoáng {value}'
+profession-smelting: '&eYêu cầu cấp Luyện kim {value}'
+profession-smithing: '&eYêu cầu cấp Rèn {value}'
+profession-woodcutting: '&eYêu cầu cấp Đốn gỗ {value}'
+
+# Chỉ số Heroes
+required-secondary-hero-level: '&eYêu cầu cấp Anh hùng phụ {value}'
+
+# Định dạng chỉ số nguyên tố
+element:
+  damage: '{color}{icon}&7 {value} sát thương {element}'
+  damage-percent: '{color}{icon}&7 +{value}% sát thương {element}'
+  defense: '{color}{icon}&7 {value} phòng thủ {element}'
+  defense-percent: '{color}{icon}&7 +{value}% phòng thủ {element}'
+  weakness: '{color}{icon}&7 {value}% điểm yếu trước {element}'
+
+# Chỉ số tùy chỉnh
 custom-myluck: '&3 &7■ May mắn: &f<plus>{value}'
