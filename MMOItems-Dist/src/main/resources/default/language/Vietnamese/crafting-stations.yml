@@ -1,7 +1,7 @@
 condition:
   profession:
-    positive: '&a✔ Yêu cầu #level# trong #profession#'
-    negative: '&c✖ Yêu cầu #level# trong #profession#'
+    positive: '&a✔ Yêu cầu cấp #level# trong nghề #profession#'
+    negative: '&c✖ Yêu cầu cấp #level# trong nghề #profession#'
   mana:
     positive: '&a✔ Yêu cầu #mana# Mana'
     negative: '&c✖ Yêu cầu #mana# Mana'
@@ -9,14 +9,14 @@ condition:
     positive: '&a✔ Yêu cầu $#money#'
     negative: '&c✖ Yêu cầu $#money#'
   level:
-    positive: '&a✔ Yêu cầu Level #level#'
-    negative: '&c✖ Yêu cầu Level #level#'
+    positive: '&a✔ Yêu cầu cấp độ #level#'
+    negative: '&c✖ Yêu cầu cấp độ #level#'
   stellium:
     positive: '&a✔ Yêu cầu #stellium# Stellium'
     negative: '&c✖ Yêu cầu #stellium# Stellium'
   stamina:
-    positive: '&a✔ Yêu cầu #stamina# Stamina'
-    negative: '&c✖ Yêu cầu #stamina# Stamina'
+    positive: '&a✔ Yêu cầu #stamina# thể lực'
+    negative: '&c✖ Yêu cầu #stamina# thể lực'
   permission:
     positive: '&a✔ #display#'
     negative: '&c✖ #display#'
@@ -24,18 +24,21 @@ condition:
     positive: '&a✔ #display#'
     negative: '&c✖ #display#'
   attribute:
-    positive: '&a✔ Yêu cầu #points# #attribute#'
-    negative: '&c✖ Yêu cầu #points# #attribute#'
+    positive: '&a✔ Yêu cầu #points# điểm #attribute#'
+    negative: '&c✖ Yêu cầu #points# điểm #attribute#'
   class:
-    positive: '&a✔ Yêu cầu class: #class#'
-    negative: '&c✖ Yêu cầu class: #class#'
+    positive: '&a✔ Lớp nhân vật yêu cầu: #class#'
+    negative: '&c✖ Lớp nhân vật yêu cầu: #class#'
   food:
-    positive: '&a✔ Yêu cầu #food# Thức ăn'
-    negative: '&c✖ Yêu cầu #food# Thức ăn'
+    positive: '&a✔ Yêu cầu #food# điểm thức ăn'
+    negative: '&c✖ Yêu cầu #food# điểm thức ăn'
 ingredient:
   mmoitem:
-    positive: '&8✔ &7#amount# #level##item#'
+    positive: '&a✔ &7#amount# #level##item#'
     negative: '&c✖ &7#amount# #level##item#'
   vanilla:
-    positive: '&8✔ &7#amount# #item#'
+    positive: '&a✔ &7#amount# #item#'
+    negative: '&c✖ &7#amount# #item#'
+  mythic:
+    positive: '&a✔ &7#amount# #item#'
     negative: '&c✖ &7#amount# #item#'
